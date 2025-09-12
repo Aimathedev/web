@@ -1,5 +1,5 @@
 import React from "react";
-import "../css/services.css";  // rename your css file accordingly
+import "../css/services.css";  
 
 const Services = () => {
   return (
