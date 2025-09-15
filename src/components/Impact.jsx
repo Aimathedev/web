@@ -25,7 +25,7 @@ export default function Impact() {
           <p>
             Our approach allows us to deliver exceptional experiences that drive
             growth and success for all stakeholders. Let’s rise to new heights
-            with the power of digital transformation.
+            with the power of digital transform=tion.
           </p>
           <a href="#" className="learn-more">
             LEARN MORE 
